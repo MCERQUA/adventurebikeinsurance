@@ -62,7 +62,7 @@ export function StaggerItem({
   className?: string;
 }) {
   return (
-    <motion.div variants={item as any} className={cn(className)}>
+    <motion.div variants={item as any} className={cn("motion-reduce:!opacity-100 motion-reduce:!transform-none", className)}>
       {children}
     </motion.div>
   );
